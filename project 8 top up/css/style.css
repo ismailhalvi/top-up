@@ -1,0 +1,36 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    /* display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+     */
+     height: 4000px;
+}
+
+.go-top {
+    background-color: rgb(45, 45, 236);
+    color: white;
+    position: fixed;
+    padding: 10px;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: 0.3s;
+    bottom: -50px;
+    right: 30px;
+    font-size: 15px;
+    opacity: 0;
+
+}
+.go-top:hover {
+    background-color: rgb(0, 0, 139);
+}
+.go-top.top-show {
+    opacity: 1;
+    bottom: 30px;
+}
